@@ -1,0 +1,1 @@
+![plugin banner](https://media.discordapp.net/attachments/723194663519125618/833231327338823701/sig.png)
