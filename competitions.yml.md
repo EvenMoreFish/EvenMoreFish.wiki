@@ -109,6 +109,9 @@ This is the number of fish needed to win in the SPECIFIC_FISH competition type. 
 ![a SPECIFIC_FISH competition starting which requires multiple of the selected fish](https://media.discordapp.net/attachments/723194663519125618/883378196085616691/unknown.png)
 
 ***
+
+## General Settings
+
     general:
 
 `minimum-players:`
@@ -119,21 +122,13 @@ This is used if your competition doesn't have its own value of this set, for inf
 
 By setting this to **true**, only players who are holding a rod will receive messages about the ongoing competition. This applies if they're using the main-hand or off-hand. This value could be used if you're running lots of competitions that last for a long time and want to avoid sending messages to your players who aren't competing in the competition.
 
-`bossbar-colour:`
+`bossbar-colour, bossbar-prefix, allowed-rarities, number-needed`
 
-This is used if your competition doesn't have its own value of this set, for information on this value: go here.
+These are used if your competition doesn't have its own value of these set, for information on these value: check above.
 
-`bossbar-prefix:`
+***
 
-This is used if your competition doesn't have its own value of this set, for information on this value: go here.
-
-`allowed-rarities:`
-
-This is used if your competition doesn't have its own value of this set, for information on this value: go here.
-
-`number-needed:`
-
-This is used if your competition doesn't have its own value of this set, for information on this value: go here.
+## Leaderboard Settings
 
     leaderboard:
 
@@ -146,6 +141,10 @@ These are used in the {pos_colour} variable, each string in the list is each pos
 You can see that this sets the player name and fish number to the colour set in the `position-colours` value. You can modify where the position colour appears by changing the value in (messages.yml, line:63). You might want something different to appear for the LARGEST_FISH competition type and the MOST_FISH/SPECIFIC_FISH competition type, so you should see that you can change the values for both of them.
 
 ![rainbow leaderboard set from the yml code above](https://media.discordapp.net/attachments/723194663519125618/883385964809035796/unknown.png)
+
+***
+
+## Reward Settings
 
     rewards:
 
