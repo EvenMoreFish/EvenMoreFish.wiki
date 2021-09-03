@@ -4,6 +4,9 @@ This is a feature-rich plugin providing a new experience to fishing on Minecraft
 
 ## Pages
 
+* [Competition Types](https://github.com/Oheers/EvenMoreFish/wiki/Competition-Types)
+* [Competitions.yml](https://github.com/Oheers/EvenMoreFish/wiki/competitions.yml)
+
 ## Where/how to download/compile the plugin
 
 ### Downloading
