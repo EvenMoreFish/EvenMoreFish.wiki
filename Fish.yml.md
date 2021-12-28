@@ -1,6 +1,6 @@
-- Work in progress -
+[ Working on this currently ]
 
-(27th Dec 2021, 21:33 GMT)
+> 28th Dec 2021, 11:31 GMT
 
 ## The file
 This is the file for creating, modifying or deleting fish: if you're running the server locally or viewing the files on MultiCraft through FTP/SFTP, you can use a text-editor such as [Notepad++](https://notepad-plus-plus.org/). At some point in the very distant future I plan to add in a way of modifying this file using a web-editor like LuckPerms uses, but right now (and probably for quite a while) it's just the basic text editor.
@@ -34,6 +34,10 @@ This setting **requires** that you have either RedProtect or WorldGuard installe
 
 Similar to the _allowed-regions_ value, this limits which biomes the fish can be found in, and is formatted exactly the same as a list of 1 or more biomes, if the player isn't in one of these mentioned biomes they won't be able to catch this fish.
 
+`item:`
+
+This bit has [its own section.](https://github.com/Oheers/EvenMoreFish/wiki/Fish.yml/_edit#the-item-section)
+
 `glowing: `
 
 This adds a useless enchantment to the fish (unbreaking 1) and hides this enchantment from the player, so it just appears to be glowing for them. This will not be compatible with any future release that allows you to add enchantments to the fish due to the fact it hides the enchantments.
@@ -46,6 +50,50 @@ In this photo, the first fish is non-glowing (`glowing: false`) and the second i
 
 This is a permission node required for players to fish this fish, note that you **must have Vault installed** to be able to use this feature. You also need to ensure that players have at least one fish in this rarity that they will have permission to catch otherwise the plugin won't be able to give the player any fish.
 
+`size:`
+
+This one requires two values coming out of it as well, `minSize` and `maxSize`: like rarities.yml, this is the minimum size & length for the individual fish, and this will take priority over the value set in rarities.yml. By setting minSize to -1, you can disable the size of the fish completely - however the fish then can't be sold in /emf shop or enter the fishing competitions (unless it's the [MOST_FISH](https://github.com/Oheers/EvenMoreFish/wiki/Competition-Types#most_fish) competition type)
+
+![An image demonstrating the minSize and maxSize set.](https://media.discordapp.net/attachments/723194663519125618/925327899773526076/unknown.png)
+
 `weight:`
 
 When adding this, it is **imperative** you apply it to all fish in this fish's rarity - otherwise this will be the only fish to appear and it'll be pointless. A higher value of weight means the fish is more likely to appear and a lower value means it's less likely to appear, the total sum of all the fish's weights in the rarity does **not** have to add up to 100, it can be any number at all. (I did try to find a webpage but none were very relevant to what was needed)
+
+#### The "Item" Section
+
+This section explains the `item` value, which is so intricate I decided to give it its own part. Whatever follows the `item:` can be followed by any of 6 different values that define which item the fish will be, you can only choose one and can't mix and match. 
+
+`material:`
+
+This is the one you'll probably be using the most, it specifies that the fish will be set to an in-game material, such as COD, SALMON, or any other material that's shown in the `F3 + H` description of items when you hover over them with this enabled. A list of the materials allowed can be found on [the spigot javadocs.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
+
+![An image showing the F3 + H value of items in-game.](https://media.discordapp.net/attachments/723194663519125618/925335024365088798/Screenshot_2021-12-28_102707.png)
+
+This is used in one of the default generated fish (Coalfish)'s material.
+
+![The config value alongside the in-game representation.](https://media.discordapp.net/attachments/723194663519125618/925337663295336468/Untitled-1.png)
+
+`head-64:`
+
+This represents the base-64 head value that all player skulls are assigned by mojang. It should be a very long string of seemingly random letters and numbers. You can use [the minecraft-heads website`](https://minecraft-heads.com/custom-heads/) to get pre-made heads, make sure to copy this value here, at the very bottom of the webpage:
+
+![minecraft-heads website base-64 code.](https://media.discordapp.net/attachments/723194663519125618/925341210455965726/unknown.png)
+
+You can also upload your own skin to [MineSkin](https://mineskin.org/) and copy the code under the "Texture Value" field.
+
+You should put this value in quotations after the `head-64:` so it looks like this, but for your code:
+
+![head-64 in config.](https://media.discordapp.net/attachments/723194663519125618/925342772087640104/unknown.png)
+
+`head-uuid:`
+
+This also sets the fish to a player head, but using a player's UUID rather than the base-64 code. This will only work **if the player has previously joined the server**, and the player's UUID can be fetched from their name using [NameMC](https://namemc.com/) and typing their in-game name into the search bar and copying this code.
+
+![Oheers' UUID on NameMC](https://media.discordapp.net/attachments/723194663519125618/925348350511951893/Screenshot_2021-12-28_112238.png)
+
+`materials:`
+`multiple-head-64:`
+`multiple-head-uuid:`
+
+These are all for specifying multiple possible options for each fish, the plugin will choose a random value from the 
