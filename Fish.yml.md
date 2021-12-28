@@ -1,7 +1,3 @@
-[ Working on this currently ]
-
-> 28th Dec 2021, 11:31 GMT
-
 ## The file
 This is the file for creating, modifying or deleting fish: if you're running the server locally or viewing the files on MultiCraft through FTP/SFTP, you can use a text-editor such as [Notepad++](https://notepad-plus-plus.org/). At some point in the very distant future I plan to add in a way of modifying this file using a web-editor like LuckPerms uses, but right now (and probably for quite a while) it's just the basic text editor.
 
@@ -34,6 +30,44 @@ This setting **requires** that you have either RedProtect or WorldGuard installe
 
 Similar to the _allowed-regions_ value, this limits which biomes the fish can be found in, and is formatted exactly the same as a list of 1 or more biomes, if the player isn't in one of these mentioned biomes they won't be able to catch this fish.
 
+`catch-event:`
+
+The rewards you specify here will be carried out whenever the fish is caught - this can let you set multiple effects or messages to be sent through the use of commands. It's formatted exactly the same as competition rewards, which will have its own wiki guide at some point.
+
+`custom-model-data:`
+
+This allows you to set custom model data for your fish, if you wish to use a resource pack this feature will be incredibly useful for you. If the plugin is released for pre-1.14 versions in the future, you will not be able to use this feature. For more information on custom-model-data, visit [this forum post](https://www.planetminecraft.com/forums/communities/texturing/new-1-14-custom-item-models-tuto-578834/).
+
+`displayname:`
+
+This is the displayname of the fish, if this option is set it will override the name that the fish is normally given, which allows you to give the fish name some colour if you wish, this replaces the fish's name everywhere (e.g. catching, the item itself, in the leaderboard ...)
+
+`durability:`
+
+This takes an integer value for the percentage of damage the fish should have (this is only valid for tools that can be damaged) - 1% would be a very broken tool whereas 100% would be a tool with no damage indicator at all. This does not apply to fish obtained from /emf admin fish, only ones that were caught using a fishing rod.
+
+`dye-colour:`
+
+If your fish material is dyable (leather / horse armour) you can use this to set the hex value of the colour. You must use quotes around your value to prevent it being read as a comment and therefore ignored and breaking your config.
+
+![dye-colour in use in config.](https://media.discordapp.net/attachments/723194663519125618/925372880936640522/unknown.png)
+
+`eat-event:`
+
+If your fish is a consumable item such as a salmon, the rewards you specify here will be carried out when the fish is eaten. It's formatted exactly the same as competition rewards, which will have its own wiki guide at some point.
+
+`effect:`
+
+This applies a potion effect to a player, in the format EFFECT_NAME:AMPLIFIER:DURATION. For example, a fish which gives you speed I for 5 seconds would be formatted like so: `effect: SPEED:1:5`. Using this method, you can only give one effect however using `catch-event` you're able to run multiple commands to add the effects to the player. 
+
+![The config of giving a user speed I for 5 seconds.](https://media.discordapp.net/attachments/723194663519125618/925364020805001246/unknown.png)
+
+![The in-game representation of having Speed I](https://media.discordapp.net/attachments/723194663519125618/925364721404743730/unknown.png)
+
+`interact-event:`
+
+If your fish is not a consumable item, and the player right clicks the air whilst not shifting, the rewards you specify here will be carried out when the fish is eaten. It's formatted exactly the same as competition rewards, which will have its own wiki guide at some point.
+
 `item:`
 
 This bit has [its own section.](https://github.com/Oheers/EvenMoreFish/wiki/Fish.yml/_edit#the-item-section)
@@ -45,6 +79,20 @@ This adds a useless enchantment to the fish (unbreaking 1) and hides this enchan
 In this photo, the first fish is non-glowing (`glowing: false`) and the second is glowing (`glowing: true`).
 
 ![An image comparing a glowing fish with a non-glowing fish.](https://media.discordapp.net/attachments/723194663519125618/925138365114908723/unknown.png)
+
+`lore:`
+
+This adds extra lore to the fish, that can be used to give information about the fish or hints for what can happen if they eat/interact using it. This is structured in list format and added underneath the fish info.
+
+![Config and in-game representation of the fish's lore.](https://media.discordapp.net/attachments/723194663519125618/925366965978161193/unknown.png)
+
+`message:`
+
+This is a message sent when a player catches this fish, there's not much more to it in all honesty - other than the escape character `\n` lets you start on a new line.
+
+![Config for a message being sent.](https://media.discordapp.net/attachments/723194663519125618/925358694814875668/unknown.png)
+
+![An example of a message being sent](https://media.discordapp.net/attachments/723194663519125618/925358409585410058/unknown.png)
 
 `permission:`
 
@@ -96,4 +144,8 @@ This also sets the fish to a player head, but using a player's UUID rather than 
 `multiple-head-64:`
 `multiple-head-uuid:`
 
-These are all for specifying multiple possible options for each fish, the plugin will choose a random value from the 
+These are all for specifying multiple possible options for each fish, the plugin will choose a random value from the values you give to it for each time somebody catches this fish.
+
+![A set-up where coral is given a random coral item.](https://media.discordapp.net/attachments/723194663519125618/925351313506705418/unknown.png)
+
+This is a setup for coral fish, you can have unlimited options for the fish, and it's the same for both head-64 and head-uuid, just with the UUID/base-64 instead. All the options are equally weighted, meaning they're equally likely to appear.
