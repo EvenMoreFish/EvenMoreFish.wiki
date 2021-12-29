@@ -1,6 +1,68 @@
 ## The file
 This is the file for creating, modifying or deleting fish: if you're running the server locally or viewing the files on MultiCraft through FTP/SFTP, you can use a text-editor such as [Notepad++](https://notepad-plus-plus.org/). At some point in the very distant future I plan to add in a way of modifying this file using a web-editor like LuckPerms uses, but right now (and probably for quite a while) it's just the basic text editor.
 
+
+<details>
+  <summary><i>Default Fish ( click to open )</i></summary>
+
+### Common:
+  
+* Herring
+* Cod
+* Sea Bass
+* Shrimp
+* Anchovies
+* Tuna
+* Carp
+* Sardine
+* Sea Snail
+* Salmon
+* Stick
+* Fishing Rod
+* Coalfish
+* Sanfish
+
+### Uncommon:
+
+* Silver Carp
+* Stonefish
+* Starfish
+* Eel
+* Swordfish
+* Electric Eel
+* Squid
+* Pufferfish
+* Dory
+* Nemo
+* Coral
+* Jellyfish
+
+### Epic:
+
+* Parrotfish
+* Frog
+* Clownfish
+* Shark Fin
+* Dolphin
+* Elephant Fish
+* Hermit Crab
+* Glowsquid
+* Turtle
+
+### Legendary:
+
+* Breaded Fish
+* Goldfish
+* Golden Skull
+* Massive Goldfish
+* Moustache Pufferfish
+* MrCrayfish
+* Blue Whale
+* Golden Axolotl
+* Flower Fish
+  
+</details>
+
 ## Creating fish
 Fish are the most customisable feature of this plugin, which is a good job considering this is a fishing plugin! This does however mean that there's so many values its almost a skill within itself to add fish in. Hence why this wiki exists, if you intend to regularly add fish to your server I recommend the `CTRL + B` hotkey to bookmark this page to your browser. If you need any help at any point, feel free to send a message in #help-chat in [the discord help server](https://discord.gg/Hb9cj3tNbb) for further support.
 
