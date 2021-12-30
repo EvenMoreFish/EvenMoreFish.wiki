@@ -104,6 +104,8 @@ This lets fish appear without competitions occurring - this is only really worth
 
 This allows you to set custom model data for your fish, if you wish to use a resource pack this feature will be incredibly useful for you. If the plugin is released for pre-1.14 versions in the future, you will not be able to use this feature. For more information on custom-model-data, visit [this forum post](https://www.planetminecraft.com/forums/communities/texturing/new-1-14-custom-item-models-tuto-578834/).
 
+![Custom-model-data in the fish.yml file](https://media.discordapp.net/attachments/723194663519125618/926074666525810698/unknown.png)
+
 `displayname:`
 
 This is the displayname of the fish, if this option is set it will override the name that the fish is normally given, which allows you to give the fish name some colour if you wish, this replaces the fish's name everywhere (e.g. catching, the item itself, in the leaderboard ...)
