@@ -96,6 +96,10 @@ Similar to the _allowed-regions_ value, this limits which biomes the fish can be
 
 The rewards you specify here will be carried out whenever the fish is caught - this can let you set multiple effects or messages to be sent through the use of commands. It's formatted exactly the same as competition rewards, which will have its own wiki guide at some point.
 
+`comp-check-exempt:`
+
+This lets fish appear without competitions occurring - this is only really worth doing if you have fish set to only appear in competitions in your config.yml. Fish set in this value will still be just as likely to occur, as weights are respected: e.g. if you have 4 fish added across 2 rarities with equal weights, there'll be a 25% chance to catch a fish with this value with a competition going on and without a competition going on.
+
 `custom-model-data:`
 
 This allows you to set custom model data for your fish, if you wish to use a resource pack this feature will be incredibly useful for you. If the plugin is released for pre-1.14 versions in the future, you will not be able to use this feature. For more information on custom-model-data, visit [this forum post](https://www.planetminecraft.com/forums/communities/texturing/new-1-14-custom-item-models-tuto-578834/).
