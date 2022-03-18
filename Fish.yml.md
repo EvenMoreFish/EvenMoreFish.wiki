@@ -217,3 +217,9 @@ These are all for specifying multiple possible options for each fish, the plugin
 ![A set-up where coral is given a random coral item.](https://media.discordapp.net/attachments/723194663519125618/925351313506705418/unknown.png)
 
 This is a setup for coral fish, you can have unlimited options for the fish, and it's the same for both head-64 and head-uuid, just with the UUID/base-64 instead. All the options are equally weighted, meaning they're equally likely to appear.
+
+`potion:`
+And finally, there is the potion modifier, this lets you set which potion effects this fish should give, which is useful if you want to give potions as fish. This should be formatted as **effect:duration(s):amplifier**, a list of valid potion effects can be found [on the spigot javadocs.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
+
+![An image representing how to make a potion fish.](https://media.discordapp.net/attachments/723194663519125618/954420186851733575/Screenshot_2022-03-18_164126.png)
+(This creates a potion with absorption 1 for 1 second.)
