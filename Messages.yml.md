@@ -21,7 +21,8 @@ This stops the [EvenMoreFish] logo (or your server's equivalent) from displaying
 This shows the table for which tabs can be used in each message. The `id` column represents the tag given before each message in the file, (`new-first: &r{player} is now #1`: `new-first` is the id in this case. You may notice some are separated by full stops, this simply means that it is in a sub-section, for example `bossbar.hour` points to the "`hour: h` value in the `bossbar:` section.
 
 | Message ID  | Tag: `-s` | Tag: `[noPrefix]` |
-| ------------- | ------------- | ------------- |
+| :---: | :---: | :---: |
 | `admin.cannot-run-on-console`  | ❌  | ✔️ |
+| `"admin.given-player-bait"`  | ✔️  | ✔️ |
 
 
