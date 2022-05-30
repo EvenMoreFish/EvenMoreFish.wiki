@@ -23,6 +23,13 @@ This shows the table for which tabs can be used in each message. The `id` column
 | Message ID  | Tag: `-s` | Tag: `[noPrefix]` |
 | :---: | :---: | :---: |
 | `admin.cannot-run-on-console`  | ❌  | ✔️ |
-| `"admin.given-player-bait"`  | ✔️  | ✔️ |
+| `admin.given-player-bait`  | ✔️  | ✔️ |
+| `admin.given-player-fish`  | ✔️  | ✔️ |
+| `admin.open-fish-shop`  | ✔️  | ✔️ |
+| `admin.no-bait-specified`  | ❌  | ✔️ |
+| `admin.number-format-error`  | ❌  | ✔️ |
+| `admin.number-range-error`  | ❌  | ✔️ |
+| `admin.player-not-found`  | ❌  | ✔️ |
+| `admin.update-available`  | ❌  | ❌ |
 
 
