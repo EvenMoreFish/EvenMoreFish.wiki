@@ -33,7 +33,7 @@ This shows the table for which tabs can be used in each message. The `id` column
 | `admin.update-available`  | ❌  | ❌ |
 | `bait-caught` | ✔️ | ❌ |
 | `bait-use` | ✔️ | ❌ |
-| `bait-survival-limited` | ❌ | ❌\ |
+| `bait-survival-limited` | ❌ | ❌ |
 | `max-baits-reached` | ❌ | ✔️ |
 | `max-baits-reached` | ❌ | ❌ |
 | `bossbar.second` | ✔️ | ❌ |
