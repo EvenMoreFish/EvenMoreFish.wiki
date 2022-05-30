@@ -5,15 +5,23 @@ This file has every value explained already so unlike the [competitions.yml wiki
  If a message contains EvenMoreFish placeholders, e.g. {player} or {rarity} it also supports placeholderapi placeholders.
 
  Sent to players when they fish an EvenMoreFish fish
+
 `fish-caught: "&l{player} &rhas fished a {rarity_colour}{length}cm &l{rarity} {rarity_colour}{fish}!"`
+
  By setting a fish's minimum-length to less than 0, you can create a lengthless fish. This is used when a player fishes a lengthless fish.
+
 `lengthless-fish-caught: "&l{player} &rhas fished a {rarity_colour}&l{rarity} {rarity_colour}{fish}!"`
+
  Sent to a player when they don't have permission to execute a command.
+
 `no-permission: "&cYou don't have permission to run that command."`
 
  The message to be sent when a competition starts and ends
+
 `contest-start: "&rA fishing contest for {type} has started."`
+
 `contest-end: "&rThe fishing contest has ended."`
+
  The message to be sent when a player joins whilst a competition is going on
 `contest-join: "&rA fishing contest for {type} is occurring."`
 
