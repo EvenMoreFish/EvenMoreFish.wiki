@@ -67,9 +67,13 @@ This shows the table for which tabs can be used in each message. The `id` column
 | `no-permission` | ❌ | ✔️ |
 | `no-winners` | ✔️ | ✔️ |
 | `not-enough-players` | ✔️ | ❌ |
-| `emf-competition-fish-format` | ❌ | ❌ |
-| `no-competition-running` | ❌ | ❌ |
-| `no-player-in-place` | ❌ | ❌ |
+| `emf-competition-fish-format` | ✔️ | ❌ |
+| `emf-lengthless-fish-format` | ✔️ | ❌ |
+| `emf-most-fish-format` | ✔️ | ❌ |
+| `no-competition-running` | ✔️ | ❌ |
+| `no-player-in-place` | ✔️ | ❌ |
+| `emf-size-during-most-fish` | ✔️ | ❌ |
+| `emf-time-remaining` | ✔️ | ❌ |
 | `admin.reload` | ❌ | ❌ |
 | `time-alert` | ❌ | ✔️ |
 | `toggle-on` | ❌ | ✔️ |
