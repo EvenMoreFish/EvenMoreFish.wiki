@@ -18,8 +18,9 @@ This stops the [EvenMoreFish] logo (or your server's equivalent) from displaying
 ***
 
 ## Use Table
-This shows the table for which tabs can be used in each message. The `id` column represents the tag given before each message in the file, (`new-first: &r{player} is now #1`: `new-first` is the id in this case. You may notice some are separated by full stops, this simply means that it is in a sub-section, for example `bossbar.hour` points to the "`hour: h` value in the `bossbar:` section.
-
+This shows the table for which tabs can be used in each message. The `id` column represents the tag given before each message in the file, (`new-first: &r{player} is now #1`: `new-first` is the id in this case. You may notice some are separated by full stops, this simply means that it is in a sub-section, for example `bossbar.hour` points to the "`hour: h` value in the `bossbar:` section. 
+➖ (Not applicable: there isn't a prefix there anyway).
+ 
 | Message ID  | Tag: `-s` | Tag: `[noPrefix]` |
 | :---: | :---: | :---: |
 | `admin.cannot-run-on-console`  | ❌  | ✔️ |
@@ -34,25 +35,24 @@ This shows the table for which tabs can be used in each message. The `id` column
 | `bait-catch` | ✔️ | ❌ |
 | `bait-use` | ✔️ | ❌ |
 | `bait-survival-limited` | ❌ | ❌ |
-| `max-baits-reached` | ❌ | ✔️ |
 | `max-baits-reached` | ❌ | ❌ |
-| `bossbar.second` | ✔️ | ❌ |
-| `bossbar.minute` | ✔️ | ❌ |
-| `bossbar.hour` | ✔️ | ❌ |
-| `bossbar.remaining` | ✔️ | ❌ |
+| `bossbar.second` | ✔️ | ➖ |
+| `bossbar.minute` | ✔️ | ➖ |
+| `bossbar.hour` | ✔️ | ➖ |
+| `bossbar.remaining` | ✔️ | ➖ |
 | `admin.competition-already-running` | ❌ | ✔️ |
 | `contest-end` | ❌ | ❌ |
 | `contest-join` | ✔️ | ❌ |
 | `contest-start` | ❌ | ❌ |
-| `competition-types.largest` | ✔️ | ❌ |
-| `competition-types.most` | ✔️ | ❌ |
-| `competition-types.specific` | ✔️ | ❌ |
+| `competition-types.largest` | ✔️ | ➖ |
+| `competition-types.most` | ✔️ | ➖ |
+| `competition-types.specific` | ✔️ | ➖ |
 | `single-winner` | ✔️ | ✔️ |
 | `admin.economy-disabled` | ❌ | ❌ |
 | `place-fish-blocked` | ✔️ | ✔️ |
-| `fish-caught` | ✔️ | ❌ |
-| `lengthless-fish-caught` | ✔️ | ❌ |
-| `fish-lore` | ❌ | ❌ |
+| `fish-caught` | ✔️ | ➖ |
+| `lengthless-fish-caught` | ✔️ | ➖ |
+| `fish-lore` | ❌ | ➖ |
 | `fish-sale` | ✔️ | ✔️ |
 | `help-general` | ❌ | ✔️ |
 | `help-admin` | ❌ | ✔️ |
@@ -67,25 +67,25 @@ This shows the table for which tabs can be used in each message. The `id` column
 | `no-permission` | ❌ | ✔️ |
 | `no-winners` | ✔️ | ✔️ |
 | `not-enough-players` | ✔️ | ❌ |
-| `emf-competition-fish-format` | ✔️ | ❌ |
-| `emf-lengthless-fish-format` | ✔️ | ❌ |
-| `emf-most-fish-format` | ✔️ | ❌ |
-| `no-competition-running` | ✔️ | ❌ |
-| `no-player-in-place` | ✔️ | ❌ |
-| `emf-size-during-most-fish` | ✔️ | ❌ |
-| `emf-time-remaining` | ✔️ | ❌ |
+| `emf-competition-fish-format` | ✔️ | ➖ |
+| `emf-lengthless-fish-format` | ✔️ | ➖ |
+| `emf-most-fish-format` | ✔️ | ➖ |
+| `no-competition-running` | ✔️ | ➖ |
+| `no-player-in-place` | ✔️ | ➖ |
+| `emf-size-during-most-fish` | ✔️ | ➖ |
+| `emf-time-remaining` | ✔️ | ➖ |
 | `admin.reload` | ❌ | ❌ |
 | `time-alert` | ❌ | ✔️ |
 | `toggle-on` | ❌ | ✔️ |
 | `toggle-off` | ❌ | ✔️ |
-| `worth-gui-name` | ❌ | ❌ |
-| `confirm-sell-all-gui-name` | ❌ | ❌ |
-| `confirm-gui-name` | ❌ | ❌ |
-| `error-gui-name` | ❌ | ❌ |
-| `error-gui-lore` | ❌ | ❌ |
-| `error-sell-all-gui-name` | ❌ | ❌ |
-| `sell-all-name` | ❌ | ❌ |
-| `sell-all-lore` | ❌ | ❌ |
-| `sell-gui-name` | ❌ | ❌ |
-| `error-sell-all-gui-lore` | ❌ | ❌ |
-| `sell-gui-lore` | ❌ | ❌ |
+| `worth-gui-name` | ❌ | ➖ |
+| `confirm-sell-all-gui-name` | ❌ | ➖ |
+| `confirm-gui-name` | ❌ | ➖ |
+| `error-gui-name` | ❌ | ➖ |
+| `error-gui-lore` | ❌ | ➖ |
+| `error-sell-all-gui-name` | ❌ | ➖ |
+| `sell-all-name` | ❌ | ➖ |
+| `sell-all-lore` | ❌ | ➖ |
+| `sell-gui-name` | ❌ | ➖ |
+| `error-sell-all-gui-lore` | ❌ | ➖ |
+| `sell-gui-lore` | ❌ | ➖ |
