@@ -33,6 +33,7 @@ This shows the table for which tabs can be used in each message. The `id` column
 | `admin.number-range-error`  | ❌  | ✔️ |
 | `admin.player-not-found`  | ❌  | ✔️ |
 | `admin.update-available`  | ❌  | ❌ |
+| `admin.all-baits-cleared` | ✔️ | ❌ |
 | `bait-catch` | ✔️ | ❌ |
 | `bait-use` | ✔️ | ❌ |
 | `bait-survival-limited` | ❌ | ❌ |
