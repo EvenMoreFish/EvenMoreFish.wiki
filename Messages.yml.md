@@ -47,8 +47,10 @@ This shows the table for which tabs can be used in each message. The `id` column
 | `contest-join` | ✔️ | ❌ |
 | `contest-start` | ❌ | ❌ |
 | `competition-types.largest` | ✔️ | ➖ |
+| `competition-types.largest-total` | ✔️ | ➖ |
 | `competition-types.most` | ✔️ | ➖ |
 | `competition-types.specific` | ✔️ | ➖ |
+| `competition-types.specific-rarity` | ✔️ | ➖ |
 | `single-winner` | ✔️ | ✔️ |
 | `admin.economy-disabled` | ❌ | ❌ |
 | `place-fish-blocked` | ✔️ | ✔️ |
@@ -61,6 +63,7 @@ This shows the table for which tabs can be used in each message. The `id` column
 | `help-competition` | ❌ | ✔️ |
 | `admin.competition-type-invalid` | ❌ | ❌ |
 | `leaderboard-largest-fish` | ❌ | ✔️ |
+| `leaderboard-largest-total` | ❌ | ✔️ |
 | `leaderboard-most-fish` | ❌ | ✔️ |
 | `total-players` | ✔️ | ✔️ |
 | `new-first` | ✔️ | ✔️ |
