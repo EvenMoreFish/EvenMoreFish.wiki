@@ -28,6 +28,7 @@ This shows the table for which tabs can be used in each message. The `id` column
 | `admin.given-player-fish`  | ✔️  | ✔️ |
 | `admin.open-fish-shop`  | ✔️  | ✔️ |
 | `admin.no-bait-specified`  | ❌  | ✔️ |
+| `admin.must-be-holding-rod`  | ❌  | ❌ |
 | `admin.number-format-error`  | ❌  | ✔️ |
 | `admin.number-range-error`  | ❌  | ✔️ |
 | `admin.player-not-found`  | ❌  | ✔️ |
