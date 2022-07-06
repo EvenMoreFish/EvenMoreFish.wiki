@@ -29,9 +29,9 @@ There's 2 ways of doing timing, you can still use the old system however there's
 
 `blacklisted-days:`
 
-As explained in the above paragraph, you'll need to use the actual day name rather than the day's numeric value. Capitalization is ignored by the plugin, so you don't need to worry about that. If you wanted a MOST_FISH competition to only run on weekdays, it would look like this:
+As explained in the above paragraph, you'll need to use the actual day name rather than the day's numeric value. The days must be spelt out in capitals, otherwise this setting won't work. If you wanted a MOST_FISH competition to only run on weekdays, it would look like this:
 
-![A competition set to only running on weekdays](https://media.discordapp.net/attachments/723194663519125618/883283361089613824/unknown.png)
+![A competition set to only running on weekdays](https://media.discordapp.net/attachments/723194663519125618/994240422996091010/unknown.png)
 
 <u>`times:`</u>
 > This is only required if you're going with option 1.
