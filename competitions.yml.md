@@ -38,7 +38,7 @@ As explained in the above paragraph, you'll need to use the actual day name rath
 
 These are the times the plugin will run, they follow the 24 hour format, and you can have as many of these as you like (as long as they won't run at the same time as another competition). Once you've set these times, the plugin will automatically start the competition at each time on each day of the week you haven't added to `blacklisted-days`. If you wanted your competition to run at 4 AM, 12 NOON and 4PM on weekdays it should look like this:
 
-![a competition starting at 4am, 12noon and 4pm](https://media.discordapp.net/attachments/723194663519125618/883284809282117662/unknown.png)
+![a competition starting at 4am, 12noon and 4pm](https://media.discordapp.net/attachments/723194663519125618/994240880875679804/unknown.png)
 
 #### Option 2
 
