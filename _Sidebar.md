@@ -5,3 +5,4 @@ Welcome to the EvenMoreFish Wiki.
 * [Competitions.yml](https://github.com/Oheers/EvenMoreFish/wiki/competitions.yml)
 * [Fish.yml](https://github.com/Oheers/EvenMoreFish/wiki/Fish.yml)
 * [Messages.yml](https://github.com/Oheers/EvenMoreFish/wiki/Messages.yml)
+* [Requirements](https://github.com/Oheers/EvenMoreFish/wiki/Requirements)
