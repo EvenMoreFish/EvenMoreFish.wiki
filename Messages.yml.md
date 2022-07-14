@@ -67,6 +67,7 @@ This shows the table for which tabs can be used in each message. The `id` column
 | `leaderboard-most-fish` | ❌ | ✔️ |
 | `total-players` | ✔️ | ✔️ |
 | `new-first` | ✔️ | ✔️ |
+| `no-baits-on-rod` | ✔️ | ✔️ |
 | `no-competition-running` | ❌ | ❌ |
 | `no-record` | ✔️ | ✔️ |
 | `no-permission` | ❌ | ✔️ |
