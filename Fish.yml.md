@@ -208,6 +208,16 @@ This also sets the fish to a player head, but using a player's UUID rather than 
 
 ![Oheers' UUID on NameMC](https://media.discordapp.net/attachments/723194663519125618/925348350511951893/Screenshot_2021-12-28_112238.png)
 
+`own-head:`
+
+This lets you give the player their own head, unlike the other ones that take a value, this takes in a `true` value. So you would set it up like: `own-head: true`. 
+
+![A head using the own-head setting](https://media.discordapp.net/attachments/723194663519125618/1000029154789568552/unknown.png)
+
+`raw-material:`
+
+This will return just a default item to come out of the water as a normal fish would. A material is inputted but when a user catches it no lore is added, no nbt data. As a result, this **cannot** be sold in /emf shop, and must not be used for baits as it would make them completely useless.
+
 `materials:`
 `multiple-head-64:`
 `multiple-head-uuid:`
