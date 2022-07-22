@@ -162,10 +162,6 @@ This is a message sent when a player catches this fish, there's not much more to
 
 ![An example of a message being sent](https://media.discordapp.net/attachments/723194663519125618/925358409585410058/unknown.png)
 
-`permission:`
-
-This is a permission node required for players to fish this fish, note that you **must have Vault installed** to be able to use this feature. You also need to ensure that players have at least one fish in this rarity that they will have permission to catch otherwise the plugin won't be able to give the player any fish.
-
 `size:`
 
 This one requires two values coming out of it as well, `minSize` and `maxSize`: like rarities.yml, this is the minimum size & length for the individual fish, and this will take priority over the value set in rarities.yml. By setting minSize to -1, you can disable the size of the fish completely - however the fish then can't be sold in /emf shop or enter the fishing competitions (unless it's the [MOST_FISH](https://github.com/Oheers/EvenMoreFish/wiki/Competition-Types#most_fish) competition type)
