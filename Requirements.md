@@ -22,6 +22,27 @@ This restricts your users to only catching fish during certain times of the real
 
 ![A config example of using the irl-time requirement.](https://media.discordapp.net/attachments/723194663519125618/996776990814240778/unknown.png)
 
+#### Moon Phases
+This lets you restrict fish to certain moon phases, it is recommended to combine this with the ingame-time requirement as otherwise the fish may appear during daytime too, when the moon phase is irrelevant. Below is a list of all the moon phase types as referenced in EvenMoreFish and a screenshot from the Minecraft fandom wiki showing all the moon phases.
+
+<details>
+  <summary>View the moon phases ( click to open )</summary>
+
+* `FULL_MOON`
+* `WANING_GIBBOUS`
+* `LAST_QUARTER`
+* `WANING_CRESCENT`
+* `NEW_MOON`
+* `WAXING_CRESCENT`
+* `FIRST_QUARTER`
+* `WAXING_GIBBOUS`
+
+![A screenshot showing moon phases in the minecraft fandom wiki.](https://media.discordapp.net/attachments/723194663519125618/1035469989307760710/unknown.png)
+
+</details>
+
+![A config example of using the moon-phase requirement.](https://media.discordapp.net/attachments/723194663519125618/1035469657714466836/unknown.png)
+
 #### Permission
 Like biome and world requirements, this has moved from its own config setting. If you still have the old `permission:` setting for your fish not in any requirements, this will need to be converted to this new format.
 
