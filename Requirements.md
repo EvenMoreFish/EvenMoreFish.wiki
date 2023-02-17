@@ -3,6 +3,11 @@ Requirements set a list of rules for a fish to appear and can be applied to any 
 
 A few settings from pre-1.6 have been moved into requirements, so it's advised to check through this before upgrading.
 
+### Rarity requirements
+As of 1.6.10 it's possible to add in requirements to rarities. These are applied exactly the same as they are to fish in the fish.yml file and all requirements available to fish are available to rarities - if a user doesn't meet the criteria for a rarity they won't be able to catch any fish in that rarity at all.
+
+![An example of using requirements for a rarity.](https://media.discordapp.net/attachments/723194663519125618/1076122483985498212/Screenshot_2023-02-17_124527.png)
+
 ***
 
 ### Requirements
