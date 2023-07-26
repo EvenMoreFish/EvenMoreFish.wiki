@@ -154,6 +154,10 @@ This adds extra lore to the fish, that can be used to give information about the
 
 ![Config and in-game representation of the fish's lore.](https://media.discordapp.net/attachments/723194663519125618/925366965978161193/unknown.png)
 
+`disable-lore:`
+
+`disable-fisherman:`
+
 `message:`
 
 This is a message sent when a player catches this fish, there's not much more to it in all honesty - other than the escape character `\n` lets you start on a new line.
