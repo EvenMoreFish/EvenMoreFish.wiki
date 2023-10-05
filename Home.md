@@ -16,6 +16,9 @@ This is a feature-rich plugin providing a new experience to fishing on Minecraft
 
 The latest version of the plugin will always be available at the [official SpigotMC page](https://www.spigotmc.org/resources/evenmorefish-%E2%96%AA-extensive-fishing-plugin-%E2%96%AA.91310/updates). To run it on your server, insert the .jar file into your server's `plugin` folder and **restart** the server completely.
 
+### Development Builds
+Untested, bleeding edge builds are available at [Jenkins](https://ci.codemc.io/job/Oheers/job/EvenMoreFish/)
+
 ### Compiling
 
 This is for more advanced users, though it comes with the added benefit of a more up-to-date version of the plugin. Please note that self-compiled versions of the plugin may only partially work, or not work atall. In most cases, support won't be offered to versions that haven't been fully released but bug reports would be massively appreciated.
