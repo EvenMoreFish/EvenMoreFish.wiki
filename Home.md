@@ -9,6 +9,7 @@ This is a feature-rich plugin providing a new experience to fishing on Minecraft
 * [Fish.yml](https://github.com/Oheers/EvenMoreFish/wiki/Fish.yml)
 * [Messages.yml](https://github.com/Oheers/EvenMoreFish/wiki/Messages.yml)
 * [Requirements](https://github.com/Oheers/EvenMoreFish/wiki/Requirements)
+* [Developers](https://github.com/Oheers/EvenMoreFish/wiki/Developers)
 
 ## Where/how to download/compile the plugin
 
