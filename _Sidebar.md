@@ -10,10 +10,13 @@ Welcome to the EvenMoreFish Wiki.
 * [Fish.yml](https://github.com/Oheers/EvenMoreFish/wiki/Fish.yml)
 * [Messages.yml](https://github.com/Oheers/EvenMoreFish/wiki/Messages.yml)
 * [Requirements](https://github.com/Oheers/EvenMoreFish/wiki/Requirements)
+### Additional Features
+* [Reward Types](https://github.com/Oheers/EvenMoreFish/wiki/Reward-Types)
+* [Addons](https://github.com/Oheers/EvenMoreFish/wiki/Addons)
 ### Support
 * [FAQ](https://github.com/Oheers/EvenMoreFish/wiki/FAQ)
 * [Discord](https://discord.gg/Hb9cj3tNbb)
-### Additional Features 
-* [Reward Types](https://github.com/Oheers/EvenMoreFish/wiki/Addons)
-* [Addons](https://github.com/Oheers/EvenMoreFish/wiki/Addons)
+### Developers & API 
 * [Developers & API](https://github.com/Oheers/EvenMoreFish/wiki/Developers)
+* [Creating Addons](https://github.com/Oheers/EvenMoreFish/wiki/Create-Addons)
+* [Creating Reward Types](https://github.com/Oheers/EvenMoreFish/wiki/Create-Reward-Types)
