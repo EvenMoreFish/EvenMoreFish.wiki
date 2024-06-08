@@ -13,6 +13,6 @@ Welcome to the EvenMoreFish Wiki.
 ### Downloads
 * [Spigot](https://www.spigotmc.org/resources/evenmorefish-%E2%96%AA-extensive-fishing-plugin-%E2%96%AA.91310/)
 * [Development Builds](https://ci.codemc.io/job/Oheers/job/EvenMoreFish/)
-### Custom Additions & Support for External Plugins
+### Support for External Plugins
 * [Reward Types](https://github.com/Oheers/EvenMoreFish/wiki/Addons)
 * [Addons](https://github.com/Oheers/EvenMoreFish/wiki/Addons)
