@@ -65,9 +65,9 @@ These options are mostly optional, but allow you to customize each competition e
 
 This sets the colour for the bossbar that is displayed to all players during a competition. This could be used to help your players better identify which [competition type](https://github.com/Oheers/EvenMoreFish/wiki/Competition-Types) is running, or as a unique marker for which different competition it is, which would prove useful if you're running specific rewards for the competition.
 
-![the bossbar colour being set to yellow](https://media.discordapp.net/attachments/723194663519125618/883305123567259698/unknown.png) 
+![the bossbar colour being set to yellow]()
 
-![a yellow bossbar](https://media.discordapp.net/attachments/723194663519125618/883304829617831946/unknown.png)
+![a yellow bossbar](https://github.com/Oheers/EvenMoreFish/assets/4803946/1c433f5f-8192-4972-9cef-5b73cffa8e9d)
 
 `bossbar-prefix:`
 
