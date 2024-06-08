@@ -1,11 +1,11 @@
 To use, change the identifier to the one you want using the table below:
-```
-    rewards:
-      1:
-        - "MONEY:5000"
-        - "MESSAGE:&eCongratulations!"
-      2:
-        - "MONEY:2000"
+```yaml
+rewards:
+   1:
+     - "MONEY:5000"
+     - "MESSAGE:&eCongratulations!"
+   2:
+     - "MONEY:2000"
 ```
 
 ## Default Types
