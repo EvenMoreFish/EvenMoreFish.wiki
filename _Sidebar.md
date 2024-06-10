@@ -18,5 +18,6 @@ Welcome to the EvenMoreFish Wiki.
 * [Discord](https://discord.gg/Hb9cj3tNbb)
 ### Developers & API 
 * [Developers & API](https://github.com/Oheers/EvenMoreFish/wiki/Developers)
+* [NBT](https://github.com/Oheers/EvenMoreFish/wiki/NBT)
 * [Creating Addons](https://github.com/Oheers/EvenMoreFish/wiki/Create-Addons)
 * [Creating Reward Types](https://github.com/Oheers/EvenMoreFish/wiki/Create-Reward-Types)
