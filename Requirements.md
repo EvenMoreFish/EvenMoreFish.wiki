@@ -17,6 +17,8 @@ This lets you define a list of biomes the fish will only appear in, allowing you
 
 ![A config example of using the biome requirement.](https://media.discordapp.net/attachments/723194663519125618/996730507872194640/unknown.png)
 
+:information_source: Want to create groups and reuse them? [Try biome sets](https://github.com/Oheers/EvenMoreFish/wiki/Biome-Sets)
+
 #### Ingame Time
 This restricts your users to only catching fish during certain times of in-game day, this time will be inputted based on the current in-game tick, which happens 20 times every second. For example, 15 seconds past midnight would be 20*15 and four minutes would be 4*60*20. Like minSize/maxSize, you need to specify a minTime & maxTime.
 
