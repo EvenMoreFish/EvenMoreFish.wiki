@@ -10,6 +10,7 @@ Welcome to the EvenMoreFish Wiki.
 * [Fish.yml](https://github.com/Oheers/EvenMoreFish/wiki/Fish.yml)
 * [Messages.yml](https://github.com/Oheers/EvenMoreFish/wiki/Messages.yml)
 * [Requirements](https://github.com/Oheers/EvenMoreFish/wiki/Requirements)
+  * [Biome Sets](https://github.com/Oheers/EvenMoreFish/wiki/Biome-Sets)
 ### Additional Features
 * [Reward Types](https://github.com/Oheers/EvenMoreFish/wiki/Reward-Types)
 * [Addons](https://github.com/Oheers/EvenMoreFish/wiki/Addons)
