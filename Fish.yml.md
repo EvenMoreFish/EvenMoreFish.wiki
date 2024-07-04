@@ -82,49 +82,49 @@ If you would like a default fish (using just the COD) material, putting `Fish: "
 The options for fish will follow as a long list, alphabetically sorted for ease of finding however you can use `CTRL + F` to search for keywords in this wiki page. None of these options are required (apart from a few which depend upon each other), so you can mix and match to create your ideal fish!
 
 #### The Settings
-`allowed-regions:`
+##### `allowed-regions:`
 
 This setting **requires** that you have either RedProtect or WorldGuard installed on your server, this specifies the regions which the fish can only be found in - if the player is in no region or a region not specified in the allowed-regions value, the plugin either choose a different fish or no fish at all: you are able to specify more than one region
 
 ![The allowed-regions option in the config.](https://media.discordapp.net/attachments/723194663519125618/925130501512122468/unknown.png)
 
-`biomes:`
+##### `biomes:`
 
 Similar to the _allowed-regions_ value, this limits which biomes the fish can be found in, and is formatted exactly the same as a list of 1 or more biomes, if the player isn't in one of these mentioned biomes they won't be able to catch this fish.
 
-`catch-event:`
+##### `catch-event:`
 
 The rewards you specify here will be carried out whenever the fish is caught - this can let you set multiple effects or messages to be sent through the use of commands. It's formatted exactly the same as competition rewards, which will have its own wiki guide at some point.
 
-`comp-check-exempt:`
+##### `comp-check-exempt:`
 
 This lets fish appear without competitions occurring - this is only really worth doing if you have fish set to only appear in competitions in your config.yml. Fish set in this value will still be just as likely to occur, as weights are respected: e.g. if you have 4 fish added across 2 rarities with equal weights, there'll be a 25% chance to catch a fish with this value with a competition going on and without a competition going on.
 
-`custom-model-data:`
+##### `custom-model-data:`
 
 This allows you to set custom model data for your fish, if you wish to use a resource pack this feature will be incredibly useful for you. If the plugin is released for pre-1.14 versions in the future, you will not be able to use this feature. For more information on custom-model-data, visit [this forum post](https://www.planetminecraft.com/forums/communities/texturing/new-1-14-custom-item-models-tuto-578834/).
 
 ![Custom-model-data in the fish.yml file](https://media.discordapp.net/attachments/723194663519125618/926074666525810698/unknown.png)
 
-`displayname:`
+##### `displayname:`
 
 This is the displayname of the fish, if this option is set it will override the name that the fish is normally given, which allows you to give the fish name some colour if you wish, this replaces the fish's name everywhere (e.g. catching, the item itself, in the leaderboard ...)
 
-`durability:`
+##### `durability:`
 
 This takes an integer value for the percentage of damage the fish should have (this is only valid for tools that can be damaged) - 1% would be a very broken tool whereas 100% would be a tool with no damage indicator at all. This does not apply to fish obtained from /emf admin fish, only ones that were caught using a fishing rod.
 
-`dye-colour:`
+##### `dye-colour:`
 
 If your fish material is dyable (leather / horse armour) you can use this to set the hex value of the colour. You must use quotes around your value to prevent it being read as a comment and therefore ignored and breaking your config.
 
 ![dye-colour in use in config.](https://media.discordapp.net/attachments/723194663519125618/925372880936640522/unknown.png)
 
-`eat-event:`
+##### `eat-event:`
 
 If your fish is a consumable item such as a salmon, the rewards you specify here will be carried out when the fish is eaten. It's formatted exactly the same as competition rewards, which will have its own wiki guide at some point.
 
-`effect:`
+##### `effect:`
 
 This applies a potion effect to a player, in the format EFFECT_NAME:AMPLIFIER:DURATION. For example, a fish which gives you speed I for 5 seconds would be formatted like so: `effect: SPEED:1:5`. Using this method, you can only give one effect however using `catch-event` you're able to run multiple commands to add the effects to the player. 
 
@@ -132,15 +132,15 @@ This applies a potion effect to a player, in the format EFFECT_NAME:AMPLIFIER:DU
 
 ![The in-game representation of having Speed I](https://media.discordapp.net/attachments/723194663519125618/925364721404743730/unknown.png)
 
-`interact-event:`
+##### `interact-event:`
 
 If your fish is not a consumable item, and the player right clicks the air whilst not shifting, the rewards you specify here will be carried out when the fish is eaten. It's formatted exactly the same as competition rewards, which will have its own wiki guide at some point.
 
-`item:`
+##### `item:`
 
 This bit has [its own section.](https://github.com/Oheers/EvenMoreFish/wiki/Fish.yml/_edit#the-item-section)
 
-`glowing: `
+##### `glowing: `
 
 This adds a useless enchantment to the fish (unbreaking 1) and hides this enchantment from the player, so it just appears to be glowing for them. This will not be compatible with any future release that allows you to add enchantments to the fish due to the fact it hides the enchantments.
 
@@ -148,17 +148,17 @@ In this photo, the first fish is non-glowing (`glowing: false`) and the second i
 
 ![An image comparing a glowing fish with a non-glowing fish.](https://media.discordapp.net/attachments/723194663519125618/925138365114908723/unknown.png)
 
-`lore:`
+##### `lore:`
 
 This adds extra lore to the fish, that can be used to give information about the fish or hints for what can happen if they eat/interact using it. This is structured in list format and added underneath the fish info.
 
 ![Config and in-game representation of the fish's lore.](https://media.discordapp.net/attachments/723194663519125618/925366965978161193/unknown.png)
 
-`disable-lore:`
+##### `disable-lore:`
 
-`disable-fisherman:`
+##### `disable-fisherman:`
 
-`message:`
+##### `message:`
 
 This is a message sent when a player catches this fish, there's not much more to it in all honesty - other than the escape character `\n` lets you start on a new line.
 
@@ -166,13 +166,13 @@ This is a message sent when a player catches this fish, there's not much more to
 
 ![An example of a message being sent](https://media.discordapp.net/attachments/723194663519125618/925358409585410058/unknown.png)
 
-`size:`
+##### `size:`
 
 This one requires two values coming out of it as well, `minSize` and `maxSize`: like rarities.yml, this is the minimum size & length for the individual fish, and this will take priority over the value set in rarities.yml. By setting minSize to -1, you can disable the size of the fish completely - however the fish then can't be sold in /emf shop or enter the fishing competitions (unless it's the [MOST_FISH](https://github.com/Oheers/EvenMoreFish/wiki/Competition-Types#most_fish) competition type)
 
 ![An image demonstrating the minSize and maxSize set.](https://media.discordapp.net/attachments/723194663519125618/925327899773526076/unknown.png)
 
-`weight:`
+##### `weight:`
 
 When adding this, it is **imperative** you apply it to all fish in this fish's rarity - otherwise this will be the only fish to appear and it'll be pointless. A higher value of weight means the fish is more likely to appear and a lower value means it's less likely to appear, the total sum of all the fish's weights in the rarity does **not** have to add up to 100, it can be any number at all. (I did try to find a webpage but none were very relevant to what was needed)
 
@@ -180,7 +180,7 @@ When adding this, it is **imperative** you apply it to all fish in this fish's r
 
 This section explains the `item` value, which is so intricate I decided to give it its own part. Whatever follows the `item:` can be followed by any of 6 different values that define which item the fish will be, you can only choose one and can't mix and match. 
 
-`material:`
+##### `material:`
 
 This is the one you'll probably be using the most, it specifies that the fish will be set to an in-game material, such as COD, SALMON, or any other material that's shown in the `F3 + H` description of items when you hover over them with this enabled. A list of the materials allowed can be found on [the spigot javadocs.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
 
@@ -190,7 +190,7 @@ This is used in one of the default generated fish (Coalfish)'s material.
 
 ![The config value alongside the in-game representation.](https://media.discordapp.net/attachments/723194663519125618/925337663295336468/Untitled-1.png)
 
-`head-64:`
+##### `head-64:`
 
 This represents the base-64 head value that all player skulls are assigned by mojang. It should be a very long string of seemingly random letters and numbers. You can use [the minecraft-heads website`](https://minecraft-heads.com/custom-heads/) to get pre-made heads, make sure to copy this value here, at the very bottom of the webpage:
 
@@ -202,19 +202,19 @@ You should put this value in quotations after the `head-64:` so it looks like th
 
 ![head-64 in config.](https://media.discordapp.net/attachments/723194663519125618/925342772087640104/unknown.png)
 
-`head-uuid:`
+##### `head-uuid:`
 
 This also sets the fish to a player head, but using a player's UUID rather than the base-64 code. This will only work **if the player has previously joined the server**, and the player's UUID can be fetched from their name using [NameMC](https://namemc.com/) and typing their in-game name into the search bar and copying this code.
 
 ![Oheers' UUID on NameMC](https://media.discordapp.net/attachments/723194663519125618/925348350511951893/Screenshot_2021-12-28_112238.png)
 
-`own-head:`
+##### `own-head:`
 
 This lets you give the player their own head, unlike the other ones that take a value, this takes in a `true` value. So you would set it up like: `own-head: true`. 
 
 ![A head using the own-head setting](https://media.discordapp.net/attachments/723194663519125618/1000029154789568552/unknown.png)
 
-`raw-material:`
+##### `raw-material:`
 
 This will return just a default item to come out of the water as a normal fish would. A material is inputted but when a user catches it no lore is added, no nbt data. As a result, this **cannot** be sold in /emf shop, and must not be used for baits as it would make them completely useless.
 
@@ -228,7 +228,7 @@ These are all for specifying multiple possible options for each fish, the plugin
 
 This is a setup for coral fish, you can have unlimited options for the fish, and it's the same for both head-64 and head-uuid, just with the UUID/base-64 instead. All the options are equally weighted, meaning they're equally likely to appear.
 
-`potion:`
+##### `potion:`
 And finally, there is the potion modifier, this lets you set which potion effects this fish should give, which is useful if you want to give potions as fish. This should be formatted as **effect:duration(s):amplifier**, a list of valid potion effects can be found [on the spigot javadocs.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
 
 ![An image representing how to make a potion fish.](https://media.discordapp.net/attachments/723194663519125618/954420186851733575/Screenshot_2022-03-18_164126.png)
