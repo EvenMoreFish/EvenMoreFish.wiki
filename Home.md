@@ -1,3 +1,5 @@
+# This WIKI is outdated, please use https://evenmorefish.github.io/EvenMoreFish/ instead!!
+
 # Welcome to the EvenMoreFish wiki
 
 This is a feature-rich plugin providing a new experience to fishing on Minecraft servers and this wiki provides information on interacting with the plugin's API, setting it up for server admistrators and for players playing on a server using EvenMoreFish.
