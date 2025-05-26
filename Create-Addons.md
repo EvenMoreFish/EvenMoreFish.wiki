@@ -1,3 +1,5 @@
+# This page is outdated. Please use the [new wiki](https://evenmorefish.github.io/EvenMoreFish/docs/developers/creating-item-addons) instead.
+
 WIP.
 
 Example ItemsAdder Addon:
