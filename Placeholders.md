@@ -1,3 +1,5 @@
+# This page is outdated. Please use the [new wiki](https://evenmorefish.github.io/EvenMoreFish/docs/configuration/Placeholders) instead.
+
 ## Placeholders
 
 Below is a list of the plugin's placeholders and what they do:
