@@ -1,3 +1,5 @@
+# This page is outdated. Please use the [new wiki](https://evenmorefish.github.io/EvenMoreFish/docs/configuration/gui) instead.
+
 ## GUI Click Actions
 
 These actions can be used in the guis.yml and gui-fillers.yml files. 
