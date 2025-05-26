@@ -1,3 +1,5 @@
+# This page is outdated. Please use the [new wiki](https://evenmorefish.github.io/EvenMoreFish/docs/support/faq) instead.
+
 # FAQs
 
 This answers a few questions I recognize are asked pretty frequently on [the discord help server](https://discord.gg/9fRbqWTnHS):
