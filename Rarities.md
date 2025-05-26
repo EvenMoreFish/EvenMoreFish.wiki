@@ -1,3 +1,5 @@
+This page is outdated. Please use the [new wiki](https://evenmorefish.github.io/EvenMoreFish/docs/configuration/rarities) instead.
+
 ## The files
 As of EvenMoreFish 2.0, all rarity configs are located in `plugins/EvenMoreFish/rarities`.
 
