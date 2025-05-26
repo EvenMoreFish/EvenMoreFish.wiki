@@ -1,3 +1,5 @@
+# This page is outdated. Please use the [new wiki](https://evenmorefish.github.io/EvenMoreFish/docs/configuration/economy) instead.
+
 ## How to use EMF's new economy system:
 As of EvenMoreFish 2.0, the plugin is capable of supporting multiple economies at the same time.
 
