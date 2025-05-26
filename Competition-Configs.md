@@ -1,3 +1,5 @@
+# This page is outdated. Please use the [new wiki](https://evenmorefish.github.io/EvenMoreFish/docs/features/competitions/configs) instead.
+
 ## The files
 As of EvenMoreFish 2.0, all competition config files are located in `plugins/EvenMoreFish/competitions`.
 
