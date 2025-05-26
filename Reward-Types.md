@@ -1,3 +1,5 @@
+# This page is outdated. Please use the [new wiki](https://evenmorefish.github.io/EvenMoreFish/docs/configuration/reward-types) instead.
+
 To use, change the identifier to the one you want using the table below:
 ```yaml
 rewards:
