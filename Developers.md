@@ -1,3 +1,5 @@
+# This page is outdated. Please use the [new wiki](https://evenmorefish.github.io/EvenMoreFish/docs/developers/getting-started) instead.
+
 ## Using:
 Currently EMF has a 2 main artifacts for use.
 even-more-fish-api & even-more-fish-plugin
