@@ -1,3 +1,5 @@
+# This page is outdated. Please use the [new wiki](https://evenmorefish.github.io/EvenMoreFish/docs/features/addons/item-addons) instead.
+
 | Required Plugin | Prefix      | Format                     | Min Java |
 |-----------------|-------------|----------------------------|----------|
 | ItemsAdder      | itemsadder  | `itemsadder:namespace:id`  | 17       |
