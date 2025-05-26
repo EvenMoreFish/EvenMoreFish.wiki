@@ -1,3 +1,5 @@
+This page is outdated. Please use the [new wiki](https://evenmorefish.github.io/EvenMoreFish/docs/features/obtaining) instead.
+
 ## What are they?
 As of EvenMoreFish 2.0, there are three different catch types:
 - `CATCH` - These fish are obtained by fishing with a rod.
