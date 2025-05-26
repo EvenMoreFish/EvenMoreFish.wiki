@@ -1,3 +1,5 @@
+# This page is outdated. Please use the [new wiki](https://evenmorefish.github.io/EvenMoreFish/docs/configuration/database) instead.
+
 # Database Configuration
 
 > 💡 Info: The database is not enabled by default. To enable it, set:
