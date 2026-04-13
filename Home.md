@@ -1,1 +1,1 @@
-# This WIKI has been moved to [https://wiki.evenmorefish.org](https://wiki.evenmorefish.org)
+# This WIKI has been moved to [https://wiki.evenmorefish.org](https://evenmorefish.github.io/EvenMoreFish/docs/intro)
