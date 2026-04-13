@@ -1,1 +1,1 @@
-# This WIKI is outdated, please use [https://wiki.evenmorefish.org](https://wiki.evenmorefish.org) instead!!
+# This WIKI has been moved to [https://wiki.evenmorefish.org](https://wiki.evenmorefish.org)
